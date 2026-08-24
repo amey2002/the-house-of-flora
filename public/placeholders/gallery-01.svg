@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="GALLERY">
+  <rect width="800" height="1200" fill="#4A1F2A"/>
+  <ellipse cx="400" cy="744" rx="224.00000000000003" ry="456" fill="#6B2D3C" opacity="0.9"/>
+  <ellipse cx="400" cy="336.00000000000006" rx="96" ry="120" fill="#F4EFE4" opacity="0.35"/>
+  <path d="M400 216 C280 384, 256 660, 400 936 C544 660, 520 384, 400 216Z" fill="#C4A574" opacity="0.25"/>
+  <line x1="160" y1="96" x2="640" y2="96" stroke="#C4A574" stroke-width="1"/>
+  <text x="50%" y="1128" text-anchor="middle" fill="#F4EFE4" font-family="Georgia, serif" font-size="36.36363636363637" letter-spacing="3">GALLERY</text>
+</svg>

@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --forest: #16382c;
+  --forest-deep: #0f241c;
+  --ivory: #f6f1e7;
+  --ivory-deep: #ebe3d4;
+  --gold: #c4a574;
+  --gold-deep: #9a7b4f;
+  --charcoal: #2c2c2c;
+  --burgundy: #6b2d3c;
+  --line: #e4d9c5;
+}
+
+@theme inline {
+  --color-background: var(--ivory);
+  --color-foreground: var(--charcoal);
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-cormorant);
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-serif {
+  font-family: var(--font-cormorant), ui-serif, Georgia, serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

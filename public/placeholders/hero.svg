@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2000" viewBox="0 0 1600 2000" role="img" aria-label="THE HOUSE OF FLORA">
+  <rect width="1600" height="2000" fill="#0F2E24"/>
+  <ellipse cx="800" cy="1240" rx="448.00000000000006" ry="760" fill="#1B3A2F" opacity="0.9"/>
+  <ellipse cx="800" cy="560" rx="192" ry="200" fill="#F4EFE4" opacity="0.35"/>
+  <path d="M800 360 C560 640, 512 1100, 800 1560 C1088 1100, 1040 640, 800 360Z" fill="#C4A574" opacity="0.25"/>
+  <line x1="320" y1="160" x2="1280" y2="160" stroke="#C4A574" stroke-width="1"/>
+  <text x="50%" y="1880" text-anchor="middle" fill="#F4EFE4" font-family="Georgia, serif" font-size="72.72727272727273" letter-spacing="3">THE HOUSE OF FLORA</text>
+</svg>

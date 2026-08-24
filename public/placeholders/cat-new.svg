@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="NEW ARRIVALS">
+  <rect width="800" height="1000" fill="#16382C"/>
+  <ellipse cx="400" cy="620" rx="224.00000000000003" ry="380" fill="#1F4A3A" opacity="0.9"/>
+  <ellipse cx="400" cy="280" rx="96" ry="100" fill="#F4EFE4" opacity="0.35"/>
+  <path d="M400 180 C280 320, 256 550, 400 780 C544 550, 520 320, 400 180Z" fill="#C4A574" opacity="0.25"/>
+  <line x1="160" y1="80" x2="640" y2="80" stroke="#C4A574" stroke-width="1"/>
+  <text x="50%" y="940" text-anchor="middle" fill="#F4EFE4" font-family="Georgia, serif" font-size="36.36363636363637" letter-spacing="3">NEW ARRIVALS</text>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="FESTIVE">
+  <rect width="1200" height="1500" fill="#4A1F2A"/>
+  <ellipse cx="600" cy="930" rx="336.00000000000006" ry="570" fill="#6B2D3C" opacity="0.9"/>
+  <ellipse cx="600" cy="420.00000000000006" rx="144" ry="150" fill="#F4EFE4" opacity="0.35"/>
+  <path d="M600 270 C420 480, 384 825.0000000000001, 600 1170 C816.0000000000001 825.0000000000001, 780 480, 600 270Z" fill="#C4A574" opacity="0.25"/>
+  <line x1="240" y1="120" x2="960" y2="120" stroke="#C4A574" stroke-width="1"/>
+  <text x="50%" y="1410" text-anchor="middle" fill="#F4EFE4" font-family="Georgia, serif" font-size="54.54545454545455" letter-spacing="3">FESTIVE</text>
+</svg>

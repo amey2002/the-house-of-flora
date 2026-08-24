@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="SILK SAREE">
+  <rect width="900" height="1200" fill="#F4EFE4"/>
+  <ellipse cx="450" cy="744" rx="252.00000000000003" ry="456" fill="#E7DCC8" opacity="0.9"/>
+  <ellipse cx="450" cy="336.00000000000006" rx="108" ry="120" fill="#FFFFFF" opacity="0.35"/>
+  <path d="M450 216 C315 384, 288 660, 450 936 C612 660, 585 384, 450 216Z" fill="#1B3A2F" opacity="0.25"/>
+  <line x1="180" y1="96" x2="720" y2="96" stroke="#1B3A2F" stroke-width="1"/>
+  <text x="50%" y="1128" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="40.90909090909091" letter-spacing="3">SILK SAREE</text>
+</svg>
